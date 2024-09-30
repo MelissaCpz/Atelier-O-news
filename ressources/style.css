@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #ffffff00; 
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #bebebe; 
+}
+
+body {
+    display: flex;
+    justify-content: space-between;
+}
+
+.container-left {
+    width: 50%;
+
+    background: url("../images/nicole.jpg") no-repeat 50% 50%;
+    background-size: cover;
+        
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    
+    color: white;
+    padding: 20px 10px 5px 10px;
+    
+    position: sticky;
+    height: 100vh;
+    top: 0;
+    left: 0;
+}
+
+.container-left__header {
+    display: flex;
+    gap: 10px;
+}
+
+.container-left__header__title {
+    line-height: 30px;
+    text-transform: uppercase;
+}
+
+.container-left__header__logo {
+    width: 50px;
+    height: 50px;
+}
+
+.container-left__description {
+    align-self: flex-end;
+    background-color: rgba(131, 131, 131, 0.44);
+    text-align: right;
+}
+
+.container-right {
+    width: 50%;
+}
+
+.container-right h2 {
+    background-color: #f9f9f9;
+    padding: 20px;
+}
+
+.container-left__description {
+    padding: 20px;
+}
+
+.container-left__description__title h2 i {
+    font-weight: 400;
+    font-size: medium;
+}
+
+.container-left__footer {
+    align-self: flex-end;
+}
+
+.container-left__footer--links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.container-left__footer--link {
+    color: white;
+    text-decoration: none;
+}
+
+.news {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.new {
+    width: 50%;
+    border: 1px solid #eaeaea;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.new__tag {
+    width: min-content;
+    padding: 7px;
+    border-radius: 5px;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.new__tag--news {
+    background-color: #98DC62;
+}
+
+.new__tag--news::after {
+    content: "News";
+}
+
+.new__tag--team {
+    background-color: #DC5E53;
+}
+
+.new__tag--team::after {
+    content: "Team";
+}
+
+.new__tag--work {
+    background-color: #0766F0;
+}
+
+.new__tag--work::after {
+    content: "Work";
+}
+
+.new__meta {
+    display: flex;
+}
+
+.new__meta__img {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.new__meta__author::after {
+    /* &nbsp */
+    content: "\00a0";
+}
+
+.new__meta__date {
+    color: #8e8e8e;
+}
+
+.new__url {
+    color: #007bff;
+    font-weight: 700;
+}
+
+.new__url:hover {
+    color: #0056b3;
+}
