@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Page de contact | Onews</title>
+        <link rel="stylesheet" href="../css/reset.css" />
+        <link rel="stylesheet" href="../css/style.css" />
+    </head>
+
+    <body class="container">
+        <!-- bloc de gauche -->
+        <header class="left-block">
+            <div class="left-block__title-container">
+                <img class="left-block__logo" src="../images/onews.svg" alt="O'clock students news logo" />
+                <a class="left-block__link-index" href="./index.html">
+                    <h1 class="left-block__title">O'clock students news</h1>
+                </a>
+            </div>
+            <article class="left-block-article">
+                <h2 class="left-block-article__title">
+                    Latest news <span class="left-block-article__subtitle">from our students</span>
+                </h2>
+                <p class="left-block-article__text">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aut, fuga, eveniet quis atque non ea
+                    expedita itaque omnis fugiat vel magnam beatae adipisci, sed ad! Obcaecati nesciunt totam beatae
+                    eos?
+                </p>
+            </article>
+            <nav class="left-block-nav">
+                <a class="left-block-nav__link" href="">Plan du site</a>
+                <a class="left-block-nav__link" href="">Mentions légales</a>
+                <a class="left-block-nav__link" href="./contact.html">Contact</a>
+            </nav>
+        </header>
+        <!-- bloc de droite -->
+        <main class="right-block">
+            <h2 class="right-block__title">Page de contact</h2>
+
+            <!-- qui est tu -->
+            <form class="form-contact" action="">
+                <fieldset class="form-contact__fieldset">
+                    <legend class="form-contact__fieldset-legend">Identité</legend>
+                    <div class="form-contact__row">
+                        <!-- name = rangement pour le back -->
+                        <!-- value pour la valeur qui sera transmise à l'envoi -->
+                        <!-- id et for pour lier l'input au label -->
+                        <span>Je suis</span>
+                        <div>
+                            <input type="radio" name="gender" id="woman" value="woman" />
+                            <label for="woman">Une femme /</label>
+                        </div>
+                        <div>
+                            <input type="radio" name="gender" id="men" value="men" />
+                            <label for="men"> Un homme</label>
+                        </div>
+                    </div>
+                    <div class="form-contact__row">
+                        <label for="firstname">Mon prénom est</label>
+                        <input type="text" name="firstname" id="firstname" placeholder="Heba" />
+                    </div>
+                    <div class="form-contact__row">
+                        <label for="name">et mon nom</label>
+                        <input type="text" name="name" id="name" placeholder="Dupont" />
+                    </div>
+
+                    <div class="form-contact__row">
+                        <label for="how-did-you-know-us">Comment nous avez vous connu ?</label>
+                        <select name="how-did-you-know-us" id="how-did-you-know-us">
+                            <option value="">--Please choose an option--</option>
+                            <option value="google">Google</option>
+                            <option value="facebook">facebook</option>
+                            <option value="la-mama-du-quartier">La mama du quartier</option>
+                        </select>
+                    </div>
+                </fieldset>
+                <fieldset class="form-contact__fieldset">
+                    <legend>Message</legend>
+                    <div class="form-contact__row">
+                        <label for="email">Répondez moi via</label>
+                        <input type="email" name="email" id="email" placeholder="e-mail" />
+                    </div>
+                    <div class="form-contact__row">
+                        <label for="message">Je voulais vous dire que</label>
+                        <textarea name="message" id="message"></textarea>
+                    </div>
+                    <div class="form-contact__row">
+                        <label for="attachement">Et vous montrer ça aussi</label>
+                        <input type="file" name="attachement" id="attachement" />
+                    </div>
+                </fieldset>
+                <fieldset class="form-contact__fieldset">
+                    <label for="valid">Je certifie la validité</label>
+                    <input type="checkbox" id="valid" name="valid" value="true" />
+                </fieldset>
+                <button type="submit">Envoyer</button>
+            </form>
+            <!-- ton message -->
+        </main>
+    </body>
+</html>

@@ -1,3 +1,17 @@
+/*mise en page des variables en css */ 
+/* VARIABLES 
+body {
+    --link-article: #007bff;
+    --link-article-hover: #0056b3;
+    --background-header: #f9f9f9;
+    --border-article: #eaeaea;
+    --work: #0766f0;
+    --team: #dc5e53;
+    --news: #98dc62;
+}
+*/
+
+
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 * {
@@ -172,3 +186,35 @@ body {
 .new__url:hover {
     color: #0056b3;
 }
+
+
+/* PAGE DE CONTACT */
+.left-block__link-index{
+    text-decoration: none;
+    color: white;
+}
+.form-contact{
+    margin: 1rem;
+}
+.form-contact__fieldset{
+    border: unset;
+    border-left: 1px solid rgb(60, 198, 170);
+    margin: 2rem 0;
+
+}
+
+.form-contact__row{
+    display: flex;
+    justify-content: space-between;
+    margin: .4rem;
+}
+
+input[type="text"]{
+    border: none;
+    border-bottom: 1px solid rgb(60, 198, 170);
+    padding: .2rem;
+    /* ajouter une ombre à un block */
+    box-shadow: 1px 1px 4px black;
+}
+
+.
